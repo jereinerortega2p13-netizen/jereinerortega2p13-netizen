@@ -11,7 +11,7 @@ public class Jereiner extends BackendDeveloper {
 
     private final String name     = "Jereiner Castiblanco Calderon";
     private final int    age      = 19;
-    private final int    yearsOfCode = 6; // Started at 12 🚀
+    private final int    yearsOfCode = 7; // Started at 12 🚀
     private final String location = "Medellín, Colombia 🇨🇴";
     private final String[] focus  = {"Backend Development", "System Architecture", "Scalable APIs"};
     private final String english  = "B1";
